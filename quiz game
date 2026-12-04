@@ -1,0 +1,15 @@
+#include <stdio.h>
+#include <string.h>
+
+int main(){
+
+//UNFINISHED
+    char questions[][100] = {"What is 2 + 2?"};
+    
+    char options[][100] = {"\nA. 1\nB. 2\nC. 3\nD. 4"};
+    
+    printf("%s", questions[0]);
+    printf("%s", options[0]);
+    
+    return 0;
+}
