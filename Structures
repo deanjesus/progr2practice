@@ -1,0 +1,44 @@
+#include <stdio.h>
+#include <string.h>
+#include <stdbool.h>
+
+typedef struct {
+  char name[50];
+  int age;
+  float gpa;
+  bool fulltime;
+    
+}Student;
+
+void printStudent(Student student);
+
+int main(){
+    
+    Student student1 = {"Dean", 22, 3.0, true};
+    Student student2 = {"John", 23, 1.1, false};
+    Student student3 = {"Brown", 20, 1.5, true};
+    Student student4 = {0};
+    
+    strcpy(student4.name, "Henry");
+    student4.age = 22;
+    student4.gpa = 5.0;
+    student4.fulltime = false;
+    
+    
+    printStudent(student1);
+    printStudent(student2);
+    printStudent(student3);
+    printStudent(student4);
+   
+    
+    return 0;
+}
+
+void printStudent(Student student){
+    printf("\nName: %s\n", student.name);
+    printf("Age: %d\n", student.age);
+    printf("GPA: %.2lf\n", student.gpa);
+    printf("Is Student Full Time?: %s\n", (student.fulltime) ? "Yes" : "No");
+    printf("\n");
+    
+}
