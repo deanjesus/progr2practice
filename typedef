@@ -1,0 +1,25 @@
+#include <stdio.h>
+#include <stdbool.h>
+
+typedef int Number;
+typedef char String[50];
+typedef char Initials[3];
+
+int main(){
+    
+    //typedef existing_type new_name;
+    
+    Initials user1 = "BC";
+    Initials user2 = "DE";
+    Initials user3 = "FG";
+    Initials user4 = "HI";
+    
+    String name = "Bro Code";
+    
+    printf("%s\n", user1);
+    printf("%s\n", user2);
+    printf("%s\n", user3);
+    printf("%s\n", user4);
+    
+    return 0;
+}
