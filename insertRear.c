@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 void displayArr (int *arr, int size);
-void insertAtIndex (int *arr, int *size);
+void insertRear (int *arr, int *size);
 
 int main () {
     int arr[100];
@@ -17,7 +17,7 @@ int main () {
     printf("Before Insert\n");
     displayArr(arr, size);
 
-    insertAtIndex(arr, &size);
+    insertRear(arr, &size);
     printf("After Insert\n");
     displayArr(arr, size);
 
@@ -31,18 +31,12 @@ void displayArr (int *arr, int size) {
     printf("\n");
 }
 
-void insertAtIndex (int *arr, int *size) {
+void insertRear (int *arr, int *size) {
     int num;
-    int pos;
 
-    printf("Enter num to insert and index: ");
-    scanf("%d %d", &num, &pos);
+    printf("Enter num to insert: ");
+    scanf("%d", &num);
 
-    for (int i = *size + 1; i > pos; i--){
-    //starts at the index after the last element of the array
-    //starts right to left until index is reached
-        arr[i] = arr[i - 1];
-    }    
-    arr[pos] = num;
+    arr[*size] = num;
     (*size)++;
 }
